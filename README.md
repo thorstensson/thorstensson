@@ -1,25 +1,25 @@
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxt&logoColor=white)
-![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=pinia&logoColor=black)
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=pinia&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![SASS](https://img.shields.io/badge/SASS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![BEM](https://img.shields.io/badge/BEM-000000?style=flat-square&logo=bem&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Reka UI](https://img.shields.io/badge/Reka%20UI-10B981?style=flat-square&logo=rekaui&logoColor=white)
 ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=flat-square&logo=vuetify&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![ThreeJS](https://img.shields.io/badge/ThreeJS-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![PixiJS](https://img.shields.io/badge/PixiJS-E72264?style=flat-square)
+![PhaserJS](https://img.shields.io/badge/PhaserJS-8A2BE2?style=flat-square)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![Hygraph](https://img.shields.io/badge/Hygraph-000000?style=flat-square)
 ![DatoCMS](https://img.shields.io/badge/DatoCMS-FF7751?style=flat-square&logo=datocms&logoColor=white)
 ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=flat-square&logo=sanity&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![PixiJS](https://img.shields.io/badge/PixiJS-E72264?style=flat-square)
-![ThreeJS](https://img.shields.io/badge/ThreeJS-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![PhaserJS](https://img.shields.io/badge/PhaserJS-8A2BE2?style=flat-square)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![PNPM](https://img.shields.io/badge/PNPM-F69220?style=flat-square&logo=pnpm&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
@@ -33,19 +33,27 @@
 
 ---
 ### About
-I'm Thomas, a creative developer from Sweden and Tanzia, currently living in Barcelona, Spain.
+Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Interested in the intersection of frontend development, visual design, motion and data visualization. I don't get bored by stats, numbers, graphics, backend, frontend, or long hours of research.
 
-Folio : https://www.thomasthorstensson.com <br>
-Play: https://www.phaser-game.io
-
+**[Folio](https://www.thomasthorstensson.com)**
 <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Penguin/3D/penguin_3d.png" width="24">
 
 ---
-### Working on
+### Working on 
 - Components for my UI library miniml-ui.
-- Life.
+- Finding a permanent developer role. Europe: remote. Barcleona: Hybrid or remote!
+- Finding some projects to contribute to, found them, in progress.
 
 ---
+### Recent personal projects (a little bit of everything)
+- **[miniml-ui](https://github.com/thorstensson/miniml-ui)**: Minimal Vue component library, in progress. (Vue 3, Turborepo)
+- **[palestine-awareness](https://github.com/thorstensson/palestine-awareness)**: Tracking the crisis in Palestine.(SvelteKit, Mapbox, WorldNews API, Substack)
+- **[CO2-audit](https://github.com/thorstensson/CO2-audit)**: Measure a website's carbon footprint. (Nuxt 4, Puppeteer, Supabase, CO2.js)
+- **[mpthree](https://github.com/thorstensson/mpthree)**: Audio visualizer. (Web Audio API, Three.js)
+- **[paradox](https://github.com/thorstensson/paradox-game)** A retro shoot-'em-up, inspired by games like Delta, and Katakis on Commodore C64. All sprites by me. (Vanilla JavaScript, Phaser.js, Tiled, Aseprite.)
+  
+---
+
 ###
 <!--START_SECTION:activity-->
 1. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/272476038fbeed3ee0fd3ab3d70e16ea2074d6ad)
@@ -69,10 +77,6 @@ Play: https://www.phaser-game.io
 - [Thoughts on AI](https://thomasthorstensson.com/blog-post/thoughts-on-ai)
 - [Brassaï: Paris by Night](https://thomasthorstensson.com/blog-post/brassai)
 <!-- BLOG-POST-LIST:END -->
-
----
-#### Other stuff
-I’m looking to join a friendly team as a permanent developer with both Frontend (and Backend) skills. Europe: remote. Barcleona: Hybrid or remote.
 
 -----
 Credits: [thorstensson](https://github.com/thorstensson)
