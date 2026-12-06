@@ -56,16 +56,16 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 
 ###
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/272476038fbeed3ee0fd3ab3d70e16ea2074d6ad)
-2. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/65901632acc5bbfd218a2e6596f88fcc2b4f6275)
-3. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/bfa79775a3b274d3a955bd5480d59b5eddc955b9)
-4. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/67c34b638fe97a9d54649bf208fad1e047a721c3)
-5. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/44e4c2247432f9673fe4c745f881ee7a1d4b1e9c)
-6. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/825f5d91aaad5ce83dc5f0de996fadb425ca9a70)
-7. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/e1cb8be4e32df95d6125030fdd98c8f0f0670fb6)
-8. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/d9faafd56c06126eebe3742e1110100050d10ef3)
-9. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/fbdd983a3625dbd40fe321d285594c92769407ed)
-10. 📝 Committed to main in [thorstensson/portfolio-thomas](https://github.com/thorstensson/portfolio-thomas/commit/c591c0b24425bb3d89d92ea6b5d72e343ee0069b)
+1. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/96db4f4a09e76dc98b3566cfcbdca36c5dda1b06)
+2. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/272476038fbeed3ee0fd3ab3d70e16ea2074d6ad)
+3. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/65901632acc5bbfd218a2e6596f88fcc2b4f6275)
+4. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/bfa79775a3b274d3a955bd5480d59b5eddc955b9)
+5. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/67c34b638fe97a9d54649bf208fad1e047a721c3)
+6. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/44e4c2247432f9673fe4c745f881ee7a1d4b1e9c)
+7. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/825f5d91aaad5ce83dc5f0de996fadb425ca9a70)
+8. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/e1cb8be4e32df95d6125030fdd98c8f0f0670fb6)
+9. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/d9faafd56c06126eebe3742e1110100050d10ef3)
+10. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/fbdd983a3625dbd40fe321d285594c92769407ed)
 <!--END_SECTION:activity-->
 
 ---
