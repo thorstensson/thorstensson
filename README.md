@@ -50,7 +50,7 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 - **[palestine-awareness](https://github.com/thorstensson/palestine-awareness)**: Tracking the crisis in Palestine.(SvelteKit, Mapbox, WorldNews API, Substack)
 - **[CO2-audit](https://github.com/thorstensson/CO2-audit)**: Measure a website's carbon footprint. (Nuxt 4, Puppeteer, Supabase, CO2.js)
 - **[mpthree](https://github.com/thorstensson/mpthree)**: Audio visualizer. (Web Audio API, Three.js)
-- **[paradox](https://github.com/thorstensson/paradox-game)** A retro shoot-'em-up, inspired by games like Delta, and Katakis on Commodore C64. All sprites by me. (Vanilla JavaScript, Phaser.js, Tiled, Aseprite.)
+- **[paradox](https://github.com/thorstensson/paradox-game)** In the it-had-to-be-done genre. Shoot 'em up inspired by Delta, and Katakis on Commodore C64. All sprites by me. (Phaser.js, Tiled, Aseprite.)
   
 ---
 
