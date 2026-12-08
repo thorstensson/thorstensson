@@ -56,16 +56,16 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 
 ###
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/5db96992abf5990d0957acde781e9542a6749b43)
-2. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/4b459d12c20c211e64837fc8cf8cb11fa2c6599f)
-3. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/d6dfb69cd6bea533b19f6cdffebb335203d0cfc4)
-4. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/732dedf1299df60d53720dd4e0b612b119994e5b)
-5. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/312259df3de026d0ed2d4a84fb7607b1ff131d51)
-6. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/96db4f4a09e76dc98b3566cfcbdca36c5dda1b06)
-7. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/272476038fbeed3ee0fd3ab3d70e16ea2074d6ad)
-8. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/65901632acc5bbfd218a2e6596f88fcc2b4f6275)
-9. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/bfa79775a3b274d3a955bd5480d59b5eddc955b9)
-10. 📝 Committed to main in [thorstensson/paradox-game](https://github.com/thorstensson/paradox-game/commit/67c34b638fe97a9d54649bf208fad1e047a721c3)
+1. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/2f34d7d417e4efa06336b81c9b94e6580501d46f)
+2. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/661ee40c145ec2128c4b59f5fe98e612ddc8e96c)
+3. 📝 Committed to main in [thorstensson/portfolio-thomas](https://github.com/thorstensson/portfolio-thomas/commit/c3301f64a04c8b0778ce137c16f1e7f7b374688b)
+4. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/df6ed0b5d192366fe458a2295d8cc0f3d4a03c66)
+5. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/e9608053b97540adca5072473400c8d8bfc8381e)
+6. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/5db96992abf5990d0957acde781e9542a6749b43)
+7. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/4b459d12c20c211e64837fc8cf8cb11fa2c6599f)
+8. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/d6dfb69cd6bea533b19f6cdffebb335203d0cfc4)
+9. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/732dedf1299df60d53720dd4e0b612b119994e5b)
+10. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/312259df3de026d0ed2d4a84fb7607b1ff131d51)
 <!--END_SECTION:activity-->
 
 ---
