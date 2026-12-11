@@ -33,7 +33,7 @@
 
 ---
 ### About
-Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Interested in the intersection of frontend development, visual design, motion and data visualization. I don't get bored by stats, numbers, graphics, backend, frontend, or long hours of research.
+Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Interested in the intersection of frontend development, visual design, motion and data visualization.
 
 **[Folio](https://www.thomasthorstensson.com)**
 <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Penguin/3D/penguin_3d.png" width="24">
