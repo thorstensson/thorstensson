@@ -49,7 +49,6 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 - **[miniml-ui](https://github.com/thorstensson/miniml-ui)**: Minimal Vue component library, in progress. (Vue 3, Turborepo)
 - **[palestine-awareness](https://github.com/thorstensson/palestine-awareness)**: Tracking the crisis in Palestine. (SvelteKit, Mapbox, WorldNews API, Substack)
 - **[CO2-audit](https://github.com/thorstensson/CO2-audit)**: Measure a website's carbon footprint. (Nuxt 4, Puppeteer, Supabase, CO2.js)
-- **[mpthree](https://github.com/thorstensson/mpthree):** Audio visualizer. (Web Audio API, Three.js)
 - **[paradox](https://github.com/thorstensson/paradox-game):** In the it-had-to-be-done genre. Shoot 'em up inspired by Delta, and Katakis on C64. Sprites by me. (Phaser.js, Tiled, Aseprite.)
   
 ---
