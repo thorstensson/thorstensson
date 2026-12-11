@@ -41,8 +41,7 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 ---
 ### Working on 
 - Components for my UI library miniml-ui.
-- Finding a permanent developer role. Europe: remote. Barcleona: Hybrid or remote!
-- Finding some projects to contribute to, found them, in progress.
+- Finding a permanent developer role. Europe: remote. Barcleona: Hybrid or remote
 
 ---
 ### Recent personal projects (a little bit of everything)
