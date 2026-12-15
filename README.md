@@ -54,16 +54,16 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 
 ###
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/3ec56920f88b34e8f63f3e49a4d1137decd5518b)
-2. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/50f172b70bc39b6c92ba5d7eeb25a44b17aca495)
-3. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/3b789e8757c98bb7b04a9e6d108f664baf82e1fd)
-4. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/b349f2a8d463b71be665d1310088f0fc90bb8c0b)
-5. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/68b0ee9889d55279dda5ecc61230dce70ca83a75)
-6. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/5131b35398920b69590f7efda5100a2cba2a7793)
-7. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/972f721b345a1393e6624ef4624fa654b96ba97e)
-8. 🍴 Forked [vueuse/vueuse](https://github.com/vueuse/vueuse)
-9. 📝 Committed to main in [thorstensson/portfolio-thomas](https://github.com/thorstensson/portfolio-thomas/commit/ddfa8b9c3e77424e81f6ae8e94f16f2e03ec478d)
-10. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/92048c804c8d02c7e1c728626e9a5b07be1f64ff)
+1. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/4201778229b2633b4e59626926735703fdadaa7f)
+2. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/3ec56920f88b34e8f63f3e49a4d1137decd5518b)
+3. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/50f172b70bc39b6c92ba5d7eeb25a44b17aca495)
+4. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/3b789e8757c98bb7b04a9e6d108f664baf82e1fd)
+5. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/b349f2a8d463b71be665d1310088f0fc90bb8c0b)
+6. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/68b0ee9889d55279dda5ecc61230dce70ca83a75)
+7. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/5131b35398920b69590f7efda5100a2cba2a7793)
+8. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/972f721b345a1393e6624ef4624fa654b96ba97e)
+9. 🍴 Forked [vueuse/vueuse](https://github.com/vueuse/vueuse)
+10. 📝 Committed to main in [thorstensson/portfolio-thomas](https://github.com/thorstensson/portfolio-thomas/commit/ddfa8b9c3e77424e81f6ae8e94f16f2e03ec478d)
 <!--END_SECTION:activity-->
 
 ---
