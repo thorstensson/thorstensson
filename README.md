@@ -54,16 +54,16 @@ Frontend developer in Barcelona, working with Vue, Nuxt and SvelteKit. Intereste
 
 ###
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/cd6ca7a22033ed34dde734bfdb8b5bee206909d1)
-2. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/a81852c2e2f7bc75daa3b395d1e06a7c09f073de)
-3. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/7fd4958962fc42ff0f02cc07e5cec13365e04865)
-4. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/847b3ecc46a1f8cbfac52a311d7811e3332e9375)
-5. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/4201778229b2633b4e59626926735703fdadaa7f)
-6. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/3ec56920f88b34e8f63f3e49a4d1137decd5518b)
-7. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/50f172b70bc39b6c92ba5d7eeb25a44b17aca495)
-8. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/3b789e8757c98bb7b04a9e6d108f664baf82e1fd)
-9. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/b349f2a8d463b71be665d1310088f0fc90bb8c0b)
-10. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/68b0ee9889d55279dda5ecc61230dce70ca83a75)
+1. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/c35bbf5cd9bdb5ed8fdbe6f567c35276a546002a)
+2. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/cd6ca7a22033ed34dde734bfdb8b5bee206909d1)
+3. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/a81852c2e2f7bc75daa3b395d1e06a7c09f073de)
+4. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/7fd4958962fc42ff0f02cc07e5cec13365e04865)
+5. 📝 Committed to main in [thorstensson/palestine-awareness](https://github.com/thorstensson/palestine-awareness/commit/847b3ecc46a1f8cbfac52a311d7811e3332e9375)
+6. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/4201778229b2633b4e59626926735703fdadaa7f)
+7. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/3ec56920f88b34e8f63f3e49a4d1137decd5518b)
+8. 📝 Committed to main in [thorstensson/miniml-ui](https://github.com/thorstensson/miniml-ui/commit/50f172b70bc39b6c92ba5d7eeb25a44b17aca495)
+9. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/3b789e8757c98bb7b04a9e6d108f664baf82e1fd)
+10. 📝 Committed to main in [thorstensson/thorstensson](https://github.com/thorstensson/thorstensson/commit/b349f2a8d463b71be665d1310088f0fc90bb8c0b)
 <!--END_SECTION:activity-->
 
 ---
